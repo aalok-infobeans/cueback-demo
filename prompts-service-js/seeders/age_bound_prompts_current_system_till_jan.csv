@@ -1,0 +1,415 @@
+old_sequential_id,prompt_question,age_lower_bound,age_upper_bound
+1149,How was your [Tag:#spring] break with [Alumni_Friend:user_friend_full_name]?,18,22
+1196,What were some crazy college parties you attended?,18,22
+1197,What was your experience at [Alumni:user_dorm]?,18,22
+1199,How was [Alumni_Friend:user_friend_birthday]'s 21st birthday?,18,22
+1200,How did you bond with your [Alumni:user_greek_affiliation] pledge class?,18,22
+1201,What was a legendary match that you had on the [Alumni:user_sport] team?,18,22
+1202,"If you could go back in time, what wisdom would you give your younger self?",16,25
+1260,What is the first friendship that you made in [Alumni:user_greek_affiliation]?,18,22
+1261,Who was the first friend you made in [Alumni:user_dorm]?,18,22
+1262,What happened on your 21st birthday?,21,21
+1263,What is an adventure you had with [Alumni_Friend:user_friend_full_name]?,18,30
+1552,How do you know [Alumni_Friend:user_friend_full_name]?,18,22
+1978,Write about a memorable summer from your childhood,5,15
+1980,Who has been a great inspiration to you?,20,1000
+1981,What does your role model mean to you?,20,1000
+1983,What is the story behind your first kiss?,14,24
+1984,What did you do on your very first date with your spouse?,19,1000
+1985,What embarrassing incident do you look back on and laugh about?,14,22
+1986,What is something you've done that frightened you?,14,30
+1988,What are some of your favorite family memories?,12,20
+1989,"If you could go back and change one thing in your life, what would it be?",15,30
+1992,What was a tough obstacle in your life that you overcame?,15,35
+1993,What was some of the best advice that you have ever received?,16,25
+1994,Write about some special vacations you've gone on,12,1000
+1996,What was some valuable advice you've gotten from a family member?,18,1000
+1997,What were some of your favorite pastimes in college?,18,22
+1998,What are some fond memories from childhood?,5,15
+2000,What historical events do you remember?,5,1000
+2001,Who is the oldest relative you remember?,5,20
+2002,"If your life story was a movie, what would be the title?",-1000,1000
+2003,Who or what always makes you smile?,-1000,1000
+2004,Write about the last time you tried something new,0,1000
+2005,Describe the last time you traveled somewhere you’d never been before,0,1000
+2006,What does “home” mean to you?,5,25
+2007,What is something that you wish you did differently in your life?,18,35
+2008,What do you want people to remember about you?,-1000,1000
+2009,"When you were younger, what did you want to be when you grew up and why?",5,18
+2010,Whose lives have you greatly impacted?,-1000,1000
+2011,What are some of the greatest adventures you've gone on?,18,40
+2012,What is the story of how your parents met?,-1000,1000
+2013,What was your childhood home like?,5,18
+2014,What advice did your family members give you that you’ve never forgotten?,15,30
+2015,What were your older relatives like?,10,30
+2017,How did your teachers inspire you?,5,22
+2018,What were some of your family's holiday traditions?,5,20
+2019,What did you enjoy doing with your childhood friends?,5,15
+2020,What prompted you to take on your first job?,16,23
+2021,Write about how you met your significant other,19,1000
+2024,Write about a job you enjoyed working at,22,1000
+2025,Who have you looked up to over the years and why?,13,1000
+2026,What do you like to read?,-1000,1000
+2027,What do some of your favorite songs remind you of?,-1000,1000
+2028,Describe a moment when you felt truly happy,5,1000
+2029,What is the story behind your name or nickname?,0,20
+2030,"What is your family's ethnic heritage, and what traditions have meaning for you?",10,1000
+2031,How would you describe yourself as a child?,5,15
+2032,"When you were a child, what did you think your life would be like in the future?",5,10
+2033,"If you had pets growing up, what were they like?",5,18
+2034,Describe a meal that a loved one prepared for you,5,1000
+2035,"If you know someone who served in the military, why did they serve?",5,1000
+2036,When did you realize that you had finally grown up?,18,30
+2037,What inspired you to pursue your past or current career?,23,1000
+2038,How has a mentor helped you in life?,20,1000
+2039,"What historical event do you think defined your generation, and why?",5,25
+2040,"What, if any, form of religion or spirituality has influenced your life?",5,1000
+2041,Share about a time you received an award or won a contest,10,1000
+2042,Describe a time you met someone famous,10,1000
+2043,Write about an adventurous thing you've done,15,1000
+2044,What life situation do you wish you had handled differently?,14,1000
+2045,What were your parents like when you were growing up?,5,18
+2046,What were your grandparents like when you were growing up?,5,18
+2047,How has your relationship with your siblings changed over the years?,0,1000
+2048,What is a kind deed that a friend has done for you?,10,1000
+2049,What did you enjoy about your first romantic relationship?,14,25
+2052,What lessons did you learn from an influential figure in your life?,15,1000
+2053,What family traditions do you hope your children and grandchildren carry on?,30,1000
+2054,What are some important lessons you’ve learned in life?,18,1000
+2055,What words of wisdom would you pass on to your younger family members?,-1000,1000
+2056,How would you like people to remember you?,65,1000
+2058,How have your tastes in food changed over the years?,10,1000
+2059,What are some of your earliest memories from elementary school?,4,10
+2061,What do you remember from your first day of elementary school?,4,5
+2062,Write about a special birthday from your childhood,5,15
+2063,What were your childhood summers like?,5,15
+2064,What do you know about your family’s history?,0,80
+2065,"What was your dream job when you were a child, and what is it now?",5,1000
+2066,What outfits did you enjoy wearing as a teenager?,13,19
+2067,What are some of your proudest achievements from school?,5,18
+2068,What were some songs you enjoyed listening to in high school?,14,18
+2069,"If you attended prom, what was the experience like?",15,18
+2070,Who had a major influence on you as a teenager?,13,19
+2071,What do you remember from your last days of high school?,17,19
+2072,How did you feel when learning how to drive?,14,19
+2073,What was your very first car like?,15,20
+2074,What were big trends when you were in high school?,14,18
+2075,What were big trends when you were in college?,17,24
+2076,"What causes were important to you in your younger years, and how have they changed?",16,1000
+2077,How would you describe each of your family members in one word?,-1000,1000
+2078,What is a fun concert you've attended?,16,1000
+2079,Share some fond winter memories from your childhood,5,15
+2080,How has your taste in films changed over the years?,10,1000
+2081,What is your earliest memory with your grandparents?,5,15
+2082,Write about a restaurant you would love to return to,10,1000
+2083,How did you meet your best friend?,5,1000
+2084,What are some memorable moments from this year?,-1000,1000
+2085,What financial management lessons would you like to share?,-1000,1000
+2086,What financial knowledge should a young person have?,20,30
+2087,What investing advice would you like to give?,-1000,1000
+2088,What financial planning lessons would you like to share?,-1000,1000
+2089,What career advice would you like to give?,-1000,1000
+2090,What was your experience buying a home?,20,40
+2091,What was your experience getting a home mortgage?,20,40
+2092,"With what you know now, what would you tell your 20-year-old self?",20,1000
+2093,"With what you know now, what would you tell your 30-year-old self?",30,1000
+2094,"With what you know now, what would you tell your 40-year-old self?",40,1000
+2095,"With what you know now, what would you tell your 50-year-old self?",50,1000
+2137,How did you meet [Alumni_Friend:user_friend_full_name]?,17,24
+2397,What is a memorable moment that you shared with your father?,13,1000
+2398,What are some memorable pranks you've pulled?,15,1000
+2413,What do your favorite smells remind you of?,15,1000
+2426,What 4th of July memories do you have?,5,1000
+2617,What memorable moment did you share with [Alumni_Friend:user_friend_full_name]?,18,1000
+2619,What did [Alumni_Friend:user_friend_full_name] teach you?,18,1000
+2631,Where were you when Donald Trump won the 2016 Presidential Election?,-1000,1000
+2632,Where were you when Barack Obama won the 2008 Presidential Election?,-1000,1000
+2690,"Where were you on September 11th, 2001?",-1000,1000
+3348,How did you feel when you saw your child for the first time?,20,40
+3349,What have you learned from being a parent?,20,1000
+3350,What advice would you share with new parents?,20,1000
+3351,How did you meet your spouse?,18,1000
+3352,What are some of your favorite memories from your wedding day?,20,40
+3414,How did you spend the eve of the new Millennium (12/31/1999)?,-1000,1000
+3415,What stories do your family recipes remind you of?,10,1000
+3416,Describe a time when you were involved in a physical fight,10,1000
+3417,What are some memorable moments from your childhood sporting days?,5,12
+3418,What is something that a younger generation will never experience?,10,30
+3419,"What is something that you're glad you tried, but do not want to do again?",10,1000
+3420,What were some big fads from when you were younger?,10,20
+3421,Share a funny story about something you did that you still laugh about,10,30
+3422,What are some of the scariest things you've seen?,10,1000
+3423,Describe a time when your gut instinct turned out to be correct,10,1000
+3424,What is a life skill you want your children/grandchildren to have?,10,20
+3425,What is a memorable moment you shared with someone you never met before?,18,1000
+3426,What lessons did you learn from some mistakes you've made in life?,15,1000
+3427,How did your career path change after college?,22,1000
+3428,What is a memorable date you've gone on?,14,1000
+3429,What is something embarrassing you did as a kid?,5,12
+3430,What new traits or trends are you noticing in modern society?,-1000,1000
+3431,What was your mom's catchphrase (something she said often)?,5,50
+3432,What was your dad's catchphrase (something he said often)?,5,50
+3433,What was your sibling's catchphrase (something they said often)?,5,50
+3434,What is something your parent said that you will never forget?,5,50
+3435,"What is something you swear you saw, but don't have any proof of?",5,1000
+3436,"What is one thing you’re proud of, but would never put on your resume?",5,1000
+3437,What is an amazing place you've traveled to?,10,1000
+3438,What motto/quote do you live by?,-1000,1000
+3439,What is some helpful advice you've received in your life?,15,40
+3674,Write about a time you did something dangerous,13,30
+3675,Share an interesting story about an ancestor,0,80
+3676,What were some of your favorite songs when you were a kid?,5,12
+3677,What do you want your kids to remember about you?,-1000,1000
+3678,What song do you want to be played at your funeral?,-1000,1000
+3679,What traits do you want your kids to have?,-1000,1000
+3680,What memories do you have of playing video games?,5,30
+3681,What memories do you have of spending time in nature?,5,24
+3682,What did your ancestors experience during WW2?,0,80
+3683,"If you could speak to a late relative or friend, what would you say?",-1000,1000
+3684,What was your earliest memory?,0,5
+3685,What glorious athletic moment do you reminisce about?,10,30
+3686,Share a funny story from your childhood,5,12
+3687,What crazy story do you need to tell?,-1000,1000
+3688,"If you could read a book again for the first time, what book would you choose?",5,1000
+3689,"What was the biggest “Wow, what a small world” moment for you?",15,1000
+3690,What did you do when you were a kid that kids can’t do anymore?,5,17
+3691,What movie instantly takes you back to your childhood?,5,17
+3692,What is a weird coincidence you've experienced?,5,1000
+3693,What is some college advice you wish you'd taken?,18,24
+3694,What is the story of your first love?,16,30
+3695,How did your parents meet?,0,80
+3696,Where did your mother grow up?,0,80
+3697,Where did your father grow up?,0,80
+3698,Where did your grandparents grow up?,0,80
+3699,Where did your grandparents meet?,0,80
+3700,Where did your parents get married?,0,80
+3701,What happened on the day you were born?,0,0
+3702,What is the source of your name?,0,0
+3703,What happened on the day your sibling(s) were born?,0,15
+3704,Which person in your family do you look like?,-1000,1000
+3705,Which person in your family do you act like?,-1000,1000
+3706,What were some of the illnesses your parents experienced when they were younger?,0,80
+3707,What are some lessons your parents learned from past experiences?,0,80
+3708,What was school like for your parents?,0,80
+3709,"What is your family's national background (English, German, Russian, etc.)?",-1000,1000
+3710,What were some of the jobs that your parents had when they were young?,0,80
+3711,What were some awards that your parents received when they were young?,0,80
+3712,What stories does your mom tell about the school she attended?,0,80
+3713,What stories does your dad tell about the school he attended?,0,80
+3714,Share an amusing story about a relative,-1000,1000
+3715,"If your parents re-married, what was it like meeting your stepparents?",5,15
+3716,When did a gut feeling save your life?,7,1000
+3717,What are some of your best stories from boot camp/basic training?,17,25
+3718,What is something that has surprised you in life?,15,1000
+3719,What are some interesting occupations your ancestors held?,0,80
+3720,What scents bring back memories of a special time in your life?,10,1000
+3721,What is a major risk you've taken in life?,18,1000
+3722,What games did you play when you were a kid?,5,12
+3723,What was the anthem of your teenage years?,13,19
+3724,What creepy places have you been to?,13,30
+3725,"What discontinued item would you bring back, and why?",10,35
+3726,"What is your 1 in 1,000,000 story?",10,1000
+3727,What's one story that you and your sibling(s) swear to take to your graves?,5,1000
+4860,Where were you on the day Apollo 11 landed on the moon?,-1000,1000
+4928,What is something you learned from a parent that you never want to forget?,15,50
+5506,What are some negotiating tips?,-1000,1000
+5837,What were your first jobs?,17,25
+5849,What jobs did you have early in your career?,17,30
+5878,What happened when you learned you were going to be a parent?,20,35
+5879,Where did you meet your first boyfriend/girlfriend?,13,25
+5880,What kind of television or movies do you like to watch?,-1000,1000
+5881,How do you feel about the place where you grew up?,5,18
+5882,"What subjects did you enjoy in school, and how do you feel about them now?",5,18
+5884,Write about a period of your life during which you underwent a major change,10,1000
+5885,How did you feel after learning how to drive?,14,22
+5886,What do you enjoy about your job?,21,1000
+5887,When was the first time you truly felt like an adult?,18,1000
+6680,What are some things you never outgrew?,10,1000
+6681,What food did you eat that you seriously regretted afterwards?,10,1000
+6682,What are the things no one tells you about living alone?,18,1000
+6683,What is something ridiculous that you believed as a child?,5,12
+6684,What is something you insist on doing the old-fashioned way?,10,40
+6685,What are some of your parents' favorite stories about you that you have no recollection of?,0,10
+6686,What is something unexpected that happened to you on vacation?,10,1000
+6687,What are some of the sneakiest things you've done in school?,5,18
+6688,What was your parents' most embarrassing moment with technology?,14,50
+6689,What is something you saw or experienced as a child that you will never forget?,5,12
+6690,What are some songs that remind you of your youth?,5,25
+6691,What significant cultural events have occurred in your lifetime?,0,1000
+6692,What are your thoughts about mortality?,65,1000
+6693,What is one thing that people should not worry so much about?,-1000,1000
+6694,What is your secret for a happy life?,-1000,1000
+6695,What do you wish younger people understood about life?,40,1000
+6696,How has your greatest passion changed over time?,10,1000
+6697,What major technological changes have occurred in your lifetime?,10,1000
+6732,What were some of your biggest 'near misses' in life?,10,1000
+6742,What motivated you to join the military?,18,25
+6743,How does your military service affect your life today?,18,1000
+6744,Why did you pick the service branch you joined?,18,25
+6745,What advice do you have for people considering joining the military?,18,1000
+6746,Where did you travel during your military service?,18,60
+6747,How did you stay in touch with loved ones during your service?,18,60
+6748,What did you do when on military leave?,18,60
+6749,What did you do during your spare time in the military?,18,60
+6750,What was a typical day in basic training like?,18,25
+6751,Who were your closest friends during your time in the military?,18,60
+6752,How did your military service impact you?,18,1000
+6761,What was your career path after you left the military?,40,1000
+6972,How useful is it to get a personal introduction into a company I’m applying to?,20,1000
+6973,How much time do hiring managers actually spend reviewing resumes?,20,1000
+6974,What are some good ways to follow up after an interview?,20,1000
+6975,What are some good questions to ask an interviewer?,20,1000
+6976,What are the differences between applying for an internship versus a full-time job?,21,1000
+6977,How helpful are cover letters?,20,1000
+6997,How much research should I do before a job interview?,20,1000
+7191,Describe a song that could have been written about you,-1000,1000
+7301,Write about a summer job you had,14,24
+7322,What are some tips for writing a good resume?,18,1000
+7780,How did you celebrate New Year's Eve?,10,1000
+7926,What memories do you have of BBQs or picnics?,10,1000
+8144,What happy memories come to mind when you think of your mom?,15,50
+8165,What has work life taught you?,18,60
+8166,What have your kids taught you?,25,1000
+8167,"When did you know your spouse was the one""?""",19,40
+8168,What hobbies did you enjoy as a child?,5,12
+8169,What are the pros and cons of buying versus renting a home?,25,1000
+8170,What are some of your favorite camping or hiking memories?,10,1000
+8171,"If you played sports in school, what motivated you to join the team?",5,18
+8172,What is a memory you have of a beautiful place you've visited,10,1000
+8173,How did you choose where to settle down?,25,50
+8174,How often do you visit the place where you grew up?,-1000,1000
+8175,Write about a challenge/difficulty you overcame in your career,18,50
+8176,What do you wish you knew when you entered the workforce?,18,24
+8177,How did you respond to tough interview questions?,18,24
+8178,What advice would you give your younger self starting your career?,18,30
+8179,Write about a person or event that completely changed your outlook on life,15,1000
+8180,Write about an unexpected friendship you made,10,1000
+8181,How did you feel when you left for college?,17,19
+8182,How did your parents feel when you left for college?,17,19
+8183,What are some things you are grateful for in life?,-1000,1000
+8184,Write about a tough experience that taught you a valuable lesson,-1000,1000
+8185,Write about a special gift you've received,10,1000
+8186,What skills are you proud of?,-1000,1000
+8187,Write about a memorable summer vacation,5,24
+8188,What are some things you do now that you never did when you were younger?,10,1000
+8189,Write about a vacation where things did not go as planned,10,1000
+8190,What was it like growing up in the 50s?,-1000,1000
+8191,What was it like growing up in the 60s?,-1000,1000
+8192,What was it like growing up in the 70s?,-1000,1000
+8193,What was it like growing up in the 80s?,-1000,1000
+8194,What are some differences between your and your parents' generations?,0,80
+8195,What are some differences between your and your children's generations?,0,80
+8196,What story or tradition has been passed down through the generations in your family?,0,80
+8197,What was a pivotal turning point in your life?,10,1000
+8198,Write about a memorable road trip,10,50
+8199,What story do friends or family members always tell about you?,10,1000
+8200,How did your heritage play a role in your upbringing?,5,18
+8201,Share a memory of cooking with a loved one,10,1000
+8202,What is something you wish you'd learned earlier in life?,15,1000
+8203,Write about an accomplishment you are proud of,15,1000
+8204,Share a treasured memory of your grandparents,5,25
+8205,Write about a treasured memory of your parents,5,50
+8206,What historical event made a significant impact on your life?,5,1000
+8207,Share a memory of a special family celebration,5,1000
+8208,Share a memory of a family reunion,5,1000
+8209,Share a memory of a college reunion,25,1000
+8210,What are some fond memories you have of your kids?,45,1000
+8211,How did becoming a parent impact your life?,20,40
+8212,What was a defining moment of your college experience?,17,24
+8213,"What places did you visit often as a child, and what did you do there?",5,12
+8214,How has your relationship with your mom changed over the years?,5,60
+8215,How has your relationship with your dad changed over the years?,5,60
+8216,Share a treasured memory of a sibling,5,1000
+8217,What self-improvement advice has helped you in life?,0,80
+8218,What have been some of the highlights of your career?,20,65
+8219,How would you describe your career path in college?,17,24
+8220,What is something you wish you had done differently in your career?,20,65
+8221,What are some things that nobody tells you about job searching?,20,60
+8222,What advice would you share with a veteran transitioning to civilian life?,40,65
+8223,How did your college experience shape you as an individual?,17,24
+8224,Share a unique experience you had in another country,5,1000
+8225,What advice would you give to someone moving to a different state or country?,20,80
+8226,Write about some hidden gems you've enjoyed visiting,5,1000
+8227,What is some good career advice you've received?,20,40
+8228,Write about a classmate who influenced your life,5,24
+8229,Write about a formative experience you had with close friends,13,30
+8230,What experiences bonded you to the friends you still keep in touch with?,13,25
+8231,Write about an experience or event that brings your family together,0,80
+8232,What traditions do you / your family have? What's a memory that you have of the tradition?,5,1000
+8233,Share some memories of your childhood best friend,5,12
+8234,Share some memories of your college best friend,17,24
+8235,What memories do you have of your current best friend,13,1000
+8236,How did your family heritage shape you as a person?,0,1000
+8237,What were you afraid of as a young person that no longer bothers you?,13,40
+8238,Write about an interesting project you worked on as a student,10,24
+8239,What were some memorable job interviews you have had?,18,50
+8360,What special memories do you have of Independence Day BBQs or picnics?,5,1000
+8382,What is something every young person should know?,18,40
+8423,Write about a time a stranger showed you kindness or helped you,10,1000
+8492,How did you spend your summers growing up?,5,17
+8562,What’s a story from your youth that you’d like your kids to know,5,30
+8857,Write about someone who made a difference in your life,5,1000
+8970,Describe a scary or frightening experience you had,5,1000
+9207,What’s the oldest thing in your house?,0,1000
+9426,Who or what are you thankful for in life?,0,1000
+10968,What were some memorable moments from 2021?,-1000,1000
+11240,Who is a historical figure you admire? Why?,0,80
+11395,Who is a woman who has positively impacted your life and how did they impact it?,5,1000
+11707,Who is a woman that you admire? Why?,-1000,1000
+15074,What are some of your favorite ways to relax and how have they changed over time?,5,1000
+18481,What music or genre reminds you of your childhood and why?,5,12
+18482,"CDs, radio, concerts - what memorable ways have you enjoyed music?",5,1000
+18483,What's on your current playlist now? How did you get introduced to it?,-1000,1000
+18484,Where did your taste in music come from? Family? Learning an instrument?,10,1000
+18485,What's one song or artist you can’t help but sing/dance to anytime it's on?,-1000,1000
+135129,What advice have you given to your kids or received from your father?,45,1000
+136003,Share a memory of a time you had to step out of your comfort zone,10,1000
+136237,"What makes someone a meaningful friend, and why?",-1000,1000
+136238,What’s a challenge you were able to pass with the support of your friends?,15,50
+136239,What’s a memory you’ve experienced with a friend that you’ll never forget?,10,1000
+136240,What’s your go-to activity you’d always do with your friend(s)?,5,1000
+136594,What is something you appreciate about where you live?,-1000,1000
+137965,What advice would you give to a recent graduate who is starting their first job?,20,24
+137983,In what ways have you challenged yourself in the past? What did you learn?,15,1000
+139135,What are some ways you relax on a day off?,24,65
+139136,What do you feel after you partake in self-care activities?,13,1000
+139137,What’s a memory of a trip where you completely felt stress-free?,13,1000
+139138,How has relaxation or mindfulness practices motivated you in your life?,-1000,1000
+139208,What do you love about your hometown and why?,-1000,1000
+139946,How do you maintain meaningful connections with important people in your life?,-1000,1000
+142127,"What would you tell your younger self, and why?",13,1000
+142128,Write a letter to a late relative or friend. What would you say and why?,0,1000
+142129,What would you put in a letter for someone who needed encouragement?,-1000,1000
+142130,Write a letter to your future self about your hopes and dreams.,-1000,80
+143961,How has recording your life made a difference in how you feel?,-1000,1000
+145009,"What would you like to know about your family’s history, and why?",0,80
+145010,List and describe as many family members you remember.,0,1000
+145011,What is a family heirloom you possess and what is the story behind it?,0,1000
+145012,"Write about a current family tradition, or one you would start and why.",-1000,1000
+145013,What meaning or history is behind your family’s surname?,0,80
+148047,Write about a go-to fall activity and why you enjoy it.,0,1000
+148048,Write about a precious fall memory from your childhood.,0,12
+148049,What are you thankful for this fall?,-1000,1000
+148050,Describe your perfect fall day!,-1000,1000
+148051,"What were your goals, and did you accomplish them?",0,1000
+148052,"What song or genre of music reminds you of your childhood, and why?",0,12
+148053,What games did you play growing up? Do you still play them now?,0,18
+148054,"What is something new you’ve learned before, or want to learn?",0,1000
+150422,Who or what are you thankful for this year?,-1000,1000
+151167,"What major milestones in your life will you never forget, and why?",0,1000
+151168,What have you celebrated recently that meant a lot to you?,0,1000
+151169,"What word or phrase would you use to describe your 2022, and why?",-1000,1000
+151170,"What milestones in life are you looking forward to, and why?",-1000,80
+151171,"As this year comes to an end, what memories are you grateful for, and why?",-1000,1000
+153602,Write a letter to yourself to set your intentions for the month and year ahead.,-1000,1000
+153603,Dig deeper by listing your 2023 wants and why those are important to you.,-1000,1000
+153604,What breakthrough moments have you experienced before?,13,1000
+153605,Compare and contrast this January with last January.,Age - 1,1000
+153606,Use this mindful strategy to reflect on your January.,-1000,1000
+153646,What advice can you share to help someone achieve their New Year's resolution?,-1000,1000
+,Write a letter of appreciation for yourself or a loved one.,-1000,1000
+,"What was a book, article, or reading that shaped you and why?",13,1000
+,Use the acronym LOVE to describe your February memories.,-1000,1000
+,"If your life were a book, what would be the title and why?",-1000,1000
+,"What comes to mind when you think of a ""gift that keeps on giving?""",-1000,1000
+156357,What relationship advice would you give to your younger self?,13,40

@@ -1,0 +1,14 @@
+{
+  "NO_DATA_FOUND": "Datos no encontrados.",
+  "API_ERROR": "Algo salió mal.",
+  "NO_STATUS_FOUND": "No se encontró ningún estado.",
+  "INVALID_MOBILE_NUMBER": "Número de teléfono inválido.",
+  "SOMETHING_WENT_WRONG": "Algo salió mal en la API.",
+  "NO_USER": "No existe tal usuario.",
+  "DATA_SUCCESS": "Datos obtenidos con éxito.",
+  "UNABLE_TO_PROCESS": "No se pudo procesar su solicitud, inténtelo de nuevo.",
+  "DATA_UPDATED": "Datos actualizados con éxito.",
+  "PLATFORM_EMPTY": "Platform no puede estar vacía.",
+  "APP_TYPE_EMPTY": "Apptype no puede estar vacía.",
+  "INVALID_PROMPT_ID": "ID de prompt inválido."
+}

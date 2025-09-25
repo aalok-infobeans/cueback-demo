@@ -1,0 +1,56 @@
+const apiAddCognitoUserResponse = {
+  message: 'Cognito user added to database successfully.',
+  code: 200,
+};
+
+const mockAddCognitoUseRequest = {
+  body: {
+    jwtToken:
+      'eyJraWQiOiJGaGpTXC9zd2NQOXRTMFFtbG9kM2RVM1Q0OFwvM1wvYmNEMVdabWVXOVA5U3lZPSIsImFsZyI6IlJTMjU2In0.eyJjdXN0b206YmlydGh5ZWFyIjoiMTk3OCIsImF0X2hhc2giOiJseldDNjRzZnhlWmFnVHhVdFhqX1FBIiwic3ViIjoiYmI2Zjc3MjgtMGM0MC00OTg0LWJjNzUtZDVhN2UyZWNlN2NkIiwiY29nbml0bzpncm91cHMiOlsidXMtZWFzdC0xX2ozazNJbzlUYV9TaWduSW5XaXRoQXBwbGUiXSwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJpc3MiOiJodHRwczpcL1wvY29nbml0by1pZHAudXMtZWFzdC0xLmFtYXpvbmF3cy5jb21cL3VzLWVhc3QtMV9qM2szSW85VGEiLCJjb2duaXRvOnVzZXJuYW1lIjoic2lnbmlud2l0aGFwcGxlXzAwMDI5Mi45NDRiZDM4Y2M5NTg0NWU2OTYyZjVhNjUyODBkNWNhZS4wNTQwIiwiZ2l2ZW5fbmFtZSI6IktpcmFuIiwib3JpZ2luX2p0aSI6ImVkOGY4YzJkLThlOTAtNDBlMi04Y2Y4LTExYTUzNTVmY2QxMSIsImF1ZCI6IjVvOXZlcTdsbnY5OWJxNjUycmFsMzdqbGEwIiwiaWRlbnRpdGllcyI6W3sidXNlcklkIjoiMDAwMjkyLjk0NGJkMzhjYzk1ODQ1ZTY5NjJmNWE2NTI4MGQ1Y2FlLjA1NDAiLCJwcm92aWRlck5hbWUiOiJTaWduSW5XaXRoQXBwbGUiLCJwcm92aWRlclR5cGUiOiJTaWduSW5XaXRoQXBwbGUiLCJpc3N1ZXIiOm51bGwsInByaW1hcnkiOiJ0cnVlIiwiZGF0ZUNyZWF0ZWQiOiIxNjc2MDI5ODQ1NTUxIn1dLCJ0b2tlbl91c2UiOiJpZCIsImF1dGhfdGltZSI6MTY3NjAzNDAzNCwibmFtZSI6IktpcmFuIFB5YXRpIiwiZXhwIjoxNjc2MDM3NjM0LCJpYXQiOjE2NzYwMzQwMzQsImZhbWlseV9uYW1lIjoiUHlhdGkiLCJqdGkiOiI0NTA1YmUyZS1iOWZjLTQ2MTgtYjY5YS03NThjNTMzYTJkMDUiLCJlbWFpbCI6Im1hZGhhdi50ZXN0MjdAZ21haWwuY29tIn0.CXwHBfCrUzHo5Kqbtn2mwUnOgRZ2vY7Vg-eQkHAtO8atyZUhGMvooux58C3gbx1-AW2WTe9_EMKjRYgxQ3ycC3ElmTqhP3WdFIVkijYQ4dgCpxFI1gOoePGbfDTFwp6aj3V7zZXpfwLJgn_JB0jwZfD4BtLiPXYNzwLBuA5OXLc-UcaqbIZ8uJs-SYlBNJHYkIQ4NsqfFh_ZGeDT9Zg6C_oqLzFDoo1K-jujZmQLbeLtABfSOWJjtPugED3qY_F37RicICUyzbm1Lp6yhzTkPHR9hHUlB-vD71zzcCKTvHz2ux1TayyBRdU8G3wGVlBsEwmpaPccXQUCJkHgFTpkFg',
+  },
+  user: {
+    sub: 'de6c2fdf-3800-4b0c-b569-e5a4a6458624',
+  },
+  identities: [
+    {
+      userId: '117641577882749321369',
+      providerName: 'Google',
+      providerType: 'Google',
+      issuer: null,
+      primary: 'true',
+      dateCreated: '1672223997283',
+    },
+  ],
+  headers: {
+    authorization:
+      'eyJraWQiOiJGaGpTXC9zd2NQOXRTMFFtbG9kM2RVM1Q0OFwvM1wvYmNEMVdabWVXOVA5U3lZPSIsImFsZyI6IlJTMjU2In0.eyJjdXN0b206YmlydGh5ZWFyIjoiMTk3OCIsImF0X2hhc2giOiJseldDNjRzZnhlWmFnVHhVdFhqX1FBIiwic3ViIjoiYmI2Zjc3MjgtMGM0MC00OTg0LWJjNzUtZDVhN2UyZWNlN2NkIiwiY29nbml0bzpncm91cHMiOlsidXMtZWFzdC0xX2ozazNJbzlUYV9TaWduSW5XaXRoQXBwbGUiXSwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJpc3MiOiJodHRwczpcL1wvY29nbml0by1pZHAudXMtZWFzdC0xLmFtYXpvbmF3cy5jb21cL3VzLWVhc3QtMV9qM2szSW85VGEiLCJjb2duaXRvOnVzZXJuYW1lIjoic2lnbmlud2l0aGFwcGxlXzAwMDI5Mi45NDRiZDM4Y2M5NTg0NWU2OTYyZjVhNjUyODBkNWNhZS4wNTQwIiwiZ2l2ZW5fbmFtZSI6IktpcmFuIiwib3JpZ2luX2p0aSI6ImVkOGY4YzJkLThlOTAtNDBlMi04Y2Y4LTExYTUzNTVmY2QxMSIsImF1ZCI6IjVvOXZlcTdsbnY5OWJxNjUycmFsMzdqbGEwIiwiaWRlbnRpdGllcyI6W3sidXNlcklkIjoiMDAwMjkyLjk0NGJkMzhjYzk1ODQ1ZTY5NjJmNWE2NTI4MGQ1Y2FlLjA1NDAiLCJwcm92aWRlck5hbWUiOiJTaWduSW5XaXRoQXBwbGUiLCJwcm92aWRlclR5cGUiOiJTaWduSW5XaXRoQXBwbGUiLCJpc3N1ZXIiOm51bGwsInByaW1hcnkiOiJ0cnVlIiwiZGF0ZUNyZWF0ZWQiOiIxNjc2MDI5ODQ1NTUxIn1dLCJ0b2tlbl91c2UiOiJpZCIsImF1dGhfdGltZSI6MTY3NjAzNDAzNCwibmFtZSI6IktpcmFuIFB5YXRpIiwiZXhwIjoxNjc2MDM3NjM0LCJpYXQiOjE2NzYwMzQwMzQsImZhbWlseV9uYW1lIjoiUHlhdGkiLCJqdGkiOiI0NTA1YmUyZS1iOWZjLTQ2MTgtYjY5YS03NThjNTMzYTJkMDUiLCJlbWFpbCI6Im1hZGhhdi50ZXN0MjdAZ21haWwuY29tIn0.CXwHBfCrUzHo5Kqbtn2mwUnOgRZ2vY7Vg-eQkHAtO8atyZUhGMvooux58C3gbx1-AW2WTe9_EMKjRYgxQ3ycC3ElmTqhP3WdFIVkijYQ4dgCpxFI1gOoePGbfDTFwp6aj3V7zZXpfwLJgn_JB0jwZfD4BtLiPXYNzwLBuA5OXLc-UcaqbIZ8uJs-SYlBNJHYkIQ4NsqfFh_ZGeDT9Zg6C_oqLzFDoo1K-jujZmQLbeLtABfSOWJjtPugED3qY_F37RicICUyzbm1Lp6yhzTkPHR9hHUlB-vD71zzcCKTvHz2ux1TayyBRdU8G3wGVlBsEwmpaPccXQUCJkHgFTpkFg',
+  },
+};
+
+const mockAddCognitoUserSuccessResponse = {
+  data: {},
+  msgCode: 'ADDED_TO_DB',
+};
+
+const mockAddCognitoUserResponse = [
+  {
+    id: 1,
+    cognito_uid: 'de6c2fdf-3800-4b0c-b569-e5a4a6458626',
+    status: 1,
+    referral_code: 'cognito_ga6qki',
+    first_name: 'Madhav',
+    last_name: 'Singh',
+    primary_email: 'madhav.singh@infobeans.com',
+    role_id: 1,
+    updated_at: '2022-09-28T11:52:17.239Z',
+    created_at: '2022-09-28T11:52:17.239Z',
+  },
+  true,
+];
+
+module.exports = {
+  apiAddCognitoUserResponse,
+  mockAddCognitoUseRequest,
+  mockAddCognitoUserSuccessResponse,
+  mockAddCognitoUserResponse,
+};

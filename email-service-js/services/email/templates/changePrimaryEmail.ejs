@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"
+  style="margin: 0; padding: 0; background: #F3F5F7; font-family: Inter, Arial, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Primary Email</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Lora:wght@600&display=swap"
+    rel="stylesheet">
+
+
+</head>
+
+<body
+  style="margin: 0; padding: 0; background: #F3F5F7; font-family: Inter, Arial, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+
+  <table class="nav" border="0" cellspacing="0" width="100%"
+    style="background: #fff; box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1); padding: 16px 32px;">
+    <tr>
+      <td></td>
+      <td width="536">
+        <img src="https://msm-dev-public-media.s3.amazonaws.com/email-template-images/msm-logo.png" alt=""  style="height: 32px;">
+      </td>
+      <td></td>
+    </tr>
+  </table>
+
+  <table class="main" border="0" cellspacing="0" width="100%" style="padding: 16px;">
+    <tr>
+      <td></td>
+      <td width="568" class="main-container"
+        style="background: #fff; box-shadow: 0px 0px 4px rgba(11, 12, 15, 0.07), 0px 4px 8px rgba(11, 12, 15, 0.07), 0px 8px 16px rgba(11, 12, 15, 0.07); border-radius: 8px; overflow: hidden;">
+        <table class="main" border="0" cellspacing="0" width="100%" style="margin: 0; padding: 0;">
+          <tr style="margin: 0; padding: 0;">
+            <td style="margin: 0; padding: 0;">
+              <h1
+                style="padding: 24px; font-style: normal; font-weight: 600; font-size: 22px; line-height: 125%; color: #0B0C0F; margin: 0; font-family: Lora, Georgia, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+                Change Email Request Verification Email</h1>
+            </td>
+          </tr>
+          <tr style="margin: 0; padding: 0;">
+            <td style="margin: 0; padding: 0;">
+              <p style="font-style: normal; font-weight: 400; font-size: 19px; line-height: 125%; padding: 0 24px; color: #0B0C0F; margin: 12px 0;text-transform: capitalize;">Hi <%= outro[0].firstName %>,</p>
+              <p
+                style="font-style: normal; font-weight: 400; font-size: 19px; line-height: 125%; padding: 0 24px; color: #0B0C0F; margin: 12px 0;">
+                We've received your request to change the email address currently associated with your My <br>Stories Matter account.<br><br>
+                To complete the change, we will first need you to verify this email address by clicking the <br>button below. You will be taken to log into your account with your updated email address<br> and current password.
+                </p>
+            </td>
+          </tr>
+          <tr style="margin: 0; padding: 0;">
+            <td class="btn-container" style="text-align: center; margin: 0; padding: 0;" align="center">
+  <% if (locals.outro) { %>
+              <a href="<%= outro[0].validateEmail %>" target="_blank"
+                style="background: #0B0C0F; font-weight: 500; font-size: 17px; line-height: 110%; padding: 12px 16px; color: #fff; text-decoration: none; margin: 0 auto; border-radius: 1000px; display: inline-block; margin-bottom: 12px;">Confirm
+                Email <svg width="17" height="16" viewbox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"
+                  style="height: 16px; margin: auto 0;">
+                  <path d="M3.83331 7.99998H13.1666" stroke="white" stroke-width="1.33" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M8.5 3.33332L13.1667 7.99999L8.5 12.6667" stroke="white" stroke-width="1.33"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a> <% } %>
+            </td>
+          </tr>
+          <tr style="margin: 0; padding: 0;">
+            <td style="margin: 0; padding: 0;">
+              <p
+                style="font-style: normal; font-weight: 400; font-size: 19px; line-height: 125%; padding: 0 24px; color: #0B0C0F; margin: 12px 0;">
+                If the button doesn't work, please copy and paste this url into the address bar of your browser:
+              </p>
+            </td>
+          </tr>
+          <tr style="margin: 0; padding: 0;">
+            <td style="margin: 0; padding: 0;">
+              <p class="url"
+                style="font-style: normal; font-weight: 400; font-size: 15px; line-height: 125%; color: #2E313E; padding: 12px; border: 1px solid #E2E4E9; border-radius: 12px; margin: 0 24px; overflow-wrap: anywhere;">
+ <%= outro[0].validateEmail %></p>
+            </td>
+          </tr>
+          <tr style="margin: 0; padding: 0;">
+            <td style="margin: 0; padding: 0;">
+              <p
+                style="font-style: normal; font-weight: 400; font-size: 19px; line-height: 125%; padding: 0 24px; color: #0B0C0F; margin: 24px 0 0 0;">
+                Please reply to this email if you have any questions. Thank you for using My Stories Matter!</p>
+              <p
+                style="font-style: normal; font-weight: 400; font-size: 19px; line-height: 125%; padding: 0 24px; color: #0B0C0F; margin: 0 0 24px 0;">
+                The My Stories Matter Team</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td></td>
+    </tr>
+
+  </table>
+  <table class="footer" border="0" cellspacing="0" width="100%" style="color: #2E313E; padding: 32px 0 40px 0;">
+    <tr>
+      <td></td>
+      <td width="600">
+        <table width="100%">
+          <tr>
+            <td style="text-align: center;" align="center">
+              <a href="https://app.mystoriesmatter.com/" target="_blank"
+                style="text-decoration: underline; color: #2E313E; padding: 0 16px; border-right: 1px solid #C1C3CA;">My Stories Matter</a>
+              <a href="https://mystoriesmatterapp.canny.io/feature-requests" target="_blank" style="text-decoration: underline; color: #2E313E; padding: 0 16px;">Provide Feedback</a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p class="description"
+                style="margin: 0; font-style: normal; font-weight: 500; font-size: 14px; line-height: 125%; text-align: center; letter-spacing: -0.05em; padding: 16px 0;">
+                See what the My Stories Matter team has been working on to revamp our app to help you reminisce in a faster, more intuitive, and more enjoyable way.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a href="https://www.craft.do/s/XmU3VrxH3sqcoA" target="_blank" class="learn-more"
+                style="font-style: normal; font-weight: 500; font-size: 14px; line-height: 125%; text-align: center; letter-spacing: -0.05em; color: #2E313E; display: block; text-align: center; padding-bottom: 16px; border-bottom: 1px solid #C1C3CA; text-decoration: underline;">Learn
+                More</a>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p class="contact"
+                style="margin: 0; padding: 16px 0; font-style: normal; font-weight: 500; font-size: 13px; line-height: 125%; text-align: center; letter-spacing: -0.05em; color: #2E313E;">
+                If you have any questions please contact us at <a href="mailto:support@mystoriesmatter.com"
+                  style="font-style: normal; font-weight: 500; font-size: 13px; line-height: 125%; text-align: center; letter-spacing: -0.05em; color: #2E313E;text-decoration: underline;">support@mystoriesmatter.com</a>
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="copyright"
+              style="font-style: normal; font-weight: 500; font-size: 13px; line-height: 125%; text-align: center; letter-spacing: -0.05em; color: #4C5367;"
+              align="center">
+              <p style="margin: 0; padding: 0; padding-bottom: 8px; vertical-align: center;">&#169; 2022 My Stories Matter
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td></td>
+    </tr>
+  </table>
+
+</body>
+
+</html>
+
+</html>

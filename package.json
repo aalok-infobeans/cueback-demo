@@ -1,0 +1,36 @@
+{
+  "name": "pre-commit-hook-eslint",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky install",
+    "install": "cd media-services-js && npm install && cd ../memories-service-js && npm install && cd ../users-service-js && npm install && cd ../prompts-service-js && npm install && cd ../notification-service-js && npm install && cd ..",
+    "db:create" : "cd media-services-js && npx sequelize db:create && cd ../memories-service-js && npx sequelize db:create && cd ../users-service-js && npx sequelize db:create && cd ../prompts-service-js && npx sequelize db:create && cd ../notification-service-js && npx sequelize db:create && cd ..",
+    "db:migrate" : "cd media-services-js && npx sequelize db:migrate && cd ../memories-service-js && npx sequelize db:migrate && cd ../users-service-js && npx sequelize db:migrate && cd ../prompts-service-js && npx sequelize db:migrate && cd ../notification-service-js && npx sequelize db:migrate && cd ..",
+    "db:seed:all" : "cd memories-service-js && npx sequelize db:seed:all && cd ../users-service-js && npx sequelize db:seed:all && cd ../prompts-service-js && npx sequelize db:seed:all && cd ../notification-service-js && npx sequelize db:seed:all && cd .."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.17.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-prettier": "^8.5.0",
+    "eslint-plugin-import": "^2.26.0",
+    "eslint-plugin-jest": "^26.5.3",
+    "eslint-plugin-prettier": "^4.0.0",
+    "eslint-plugin-security": "^1.5.0",
+    "husky": "^8.0.1",
+    "jest": "^28.1.1",
+    "lint-staged": "^13.0.1",
+    "prettier": "^2.7.1"
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --cache --fix",
+      "git add",
+      "prettier --write"
+    ]
+  }
+}
